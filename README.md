@@ -93,3 +93,7 @@ http://localhost:8000
 Desenvolvido por **Eduardo de Toledo Dias**.
 
 [Portfólio](https://dudxzz-25.github.io/portfolio-web/) · [GitHub](https://github.com/dudxzz-25) · [LinkedIn](https://www.linkedin.com/in/eduardo-de-toledo-dias-880b9834b/)
+
+## Segurança, qualidade e limitações operacionais
+
+O armazenamento é local, sem autenticação, sincronização ou criptografia. Não use para informações confidenciais. A revisão valida registros recuperados, remove eventos inline e escapa dados exibidos. Teste criação, edição, movimentação, exclusão, recarga e restauração no navegador.
