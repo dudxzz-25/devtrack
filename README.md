@@ -1,3 +1,35 @@
+# DevTrack — Lightweight Kanban Board
+
+[![CI](https://github.com/dudxzz-25/devtrack/actions/workflows/ci.yml/badge.svg)](https://github.com/dudxzz-25/devtrack/actions/workflows/ci.yml)
+
+A responsive task management application built with vanilla JavaScript.
+
+**Business use case:** Organize small development workflows and visualize task progress without a backend.
+
+## What is implemented
+
+Task creation, editing, deletion, status movement, priority and text filters, column counts and browser-local persistence.
+
+**Stack:** HTML, CSS, JavaScript, localStorage.
+
+## Run locally
+
+From the repository root:
+
+```bash
+python -m http.server 8000
+```
+
+Open http://localhost:8000.
+
+**Scope and limitations:** Local browser storage only; no authentication, server synchronization or shared team workspace. Current UI is Portuguese.
+
+[Leia a documentação em português](#português-brasil)
+
+---
+
+## Português (Brasil)
+
 # DevTrack
 
 <p align="center">
